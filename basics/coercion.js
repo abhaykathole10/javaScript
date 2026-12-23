@@ -55,3 +55,31 @@ const a = "abhay";
 const b = 5;
 
 console.log(a * b); // prints NaN -> string is coerced to NaN and multiplied with number
+
+// ABSTRACT EQUALITY ALGORITHM
+
+if ("3" == 3) {
+  // String converts to Number
+  console.log("abc is equal to 3");
+}
+
+if (true == 1) {
+  // Boolean converts to Number
+  console.log("true is equal to 1");
+}
+
+if (false == "0") {
+  // Boolean converts to Number and String converts to Number
+  console.log("false is equal to 0");
+}
+
+if ([] == false) {
+  // Object converts to primitive value and then to Number
+  console.log("[] is equal to false");
+}
+
+if ({} == false) {
+  // Object converts to primitive value and then to Number
+  // {} is converted to "[object Object]" and then to NaN, false is converted to 0, NaN != 0
+  console.log("{} is equal to false");
+}

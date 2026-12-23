@@ -50,3 +50,8 @@ console.log(typeof y); // ✅ prints "number"
 y = Boolean(y);
 
 console.log(typeof y); // ✅ prints "boolean"
+
+const a = "abhay";
+const b = 5;
+
+console.log(a * b); // prints NaN -> string is coerced to NaN and multiplied with number

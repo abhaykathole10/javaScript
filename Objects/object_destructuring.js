@@ -12,6 +12,9 @@ const obj = {
 };
 
 const { age, hobbies } = obj;
-
 console.log(age, hobbies);
 // 26 [ 'coding', 'football', 'guitar' ]
+
+const { name: naav, doesSmoke: bidiFukyaa } = obj;
+console.log(naav, bidiFukyaa);
+// Abhay false

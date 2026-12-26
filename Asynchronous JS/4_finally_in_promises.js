@@ -13,7 +13,5 @@ myPromise
   .finally(() => console.log("\nRequest Completed!"));
 
 // Requesting Data...
-
 // Data fetched successfully! || Something went wrong with the request
-
 // Request Completed!
